@@ -1,0 +1,125 @@
+{
+  "capabilities": [
+    {
+      "factIds": [
+        "opendental.capability.book"
+      ],
+      "text": "Open Dental's API can create an appointment for a patient"
+    },
+    {
+      "factIds": [
+        "opendental.capability.availability"
+      ],
+      "text": "Open Dental's API can look up open schedule times for appointments"
+    },
+    {
+      "factIds": [
+        "opendental.capability.status"
+      ],
+      "text": "Open Dental's API can update an appointment's confirmation status"
+    },
+    {
+      "factIds": [
+        "opendental.capability.lead"
+      ],
+      "text": "Open Dental's API can create a new patient record"
+    },
+    {
+      "factIds": [
+        "opendental.capability.webhooks"
+      ],
+      "text": "Open Dental supports subscriptions that deliver API events as REST-style calls to endpoints of your choice for database changes or UI actions"
+    }
+  ],
+  "faqs": [
+    {
+      "a": "Where you approve it, the agent connects to Open Dental's API and can create a patient record, book an appointment, and update a confirmation status. The agent only does what Open Dental's API allows and what you have approved it to do.",
+      "q": "Does the agent write back into Open Dental, or does it just take a message?"
+    },
+    {
+      "a": "No. You keep the software you already use. The agent works with Open Dental rather than replacing it.",
+      "q": "Will we have to replace or change Open Dental to use this?"
+    },
+    {
+      "a": "You do. You control what the agent says and does, and changes are made when you ask for them. Booking follows your own rules, such as your hours, your capacity, and what the agent won't do.",
+      "q": "Who controls what the agent says and does?"
+    },
+    {
+      "a": "Anything the agent shouldn't handle goes to your team with a summary of the call. Every call is also recorded with a transcript and a summary of what the caller needed.",
+      "q": "What happens when the agent reaches something it can't handle?"
+    },
+    {
+      "a": "The free audit takes about five minutes and shows where an AI agent would help your business first. You can also book a call with Prestique to talk through your setup.",
+      "q": "How do we find out whether this would work for our practice?"
+    },
+    {
+      "a": "Prestique is not affiliated with Open Dental. Open Dental is a trademark of its owner. Prestique builds custom AI voice and text agents for small businesses.",
+      "q": "Is Prestique affiliated with Open Dental?"
+    }
+  ],
+  "headline": "A custom AI receptionist that works with Open Dental.",
+  "howItWorks": [
+    {
+      "body": "Open Dental's API can look up open schedule times for appointments. Prestique connects the agent to that API so it works from the schedule your team works from.",
+      "title": "Checks open times in Open Dental"
+    },
+    {
+      "body": "Open Dental's API can create a new patient record and can create an appointment for a patient. Where you approve it, the agent can do both — following your rules for hours, capacity, and what it won't handle.",
+      "title": "Creates patient records and books appointments"
+    },
+    {
+      "body": "Open Dental's API can update an appointment's confirmation status and retrieve an appointment including its current status. The agent can also follow up by text message after a call. Every call is recorded with a transcript and a summary of what the caller needed.",
+      "title": "Updates confirmation status and follows up"
+    }
+  ],
+  "intro": [
+    "Prestique builds custom AI voice and text agents for small businesses, including dental practices that run Open Dental. Where Open Dental offers an API, Prestique connects the agent to it so the agent works from the same information your team sees.",
+    "The agent answers calls when your team can't — after hours and when the line is busy. Booking follows your own rules, such as your hours, your capacity, and what the agent won't do. Anything the agent shouldn't handle goes to your team with a summary of the call."
+  ],
+  "lastVerified": "2026-11-29",
+  "metaDescription": "What a custom AI receptionist from Prestique can do with Open Dental, based on Open Dental's own published API documentation.",
+  "platform": "Open Dental",
+  "slug": "open-dental",
+  "sources": [
+    {
+      "id": "opendental.capability.availability",
+      "label": "Open Dental documentation",
+      "retrieved": "2026-11-29",
+      "url": "https://www.opendental.com/site/apiappointments.html"
+    },
+    {
+      "id": "opendental.capability.book",
+      "label": "Open Dental documentation",
+      "retrieved": "2026-11-29",
+      "url": "https://www.opendental.com/site/apiappointments.html"
+    },
+    {
+      "id": "opendental.capability.lead",
+      "label": "Open Dental documentation",
+      "retrieved": "2026-11-29",
+      "url": "https://www.opendental.com/site/apipatients.html"
+    },
+    {
+      "id": "opendental.capability.status",
+      "label": "Open Dental documentation",
+      "retrieved": "2026-11-29",
+      "url": "https://www.opendental.com/site/apiappointments.html"
+    },
+    {
+      "id": "opendental.capability.status.2",
+      "label": "Open Dental documentation",
+      "retrieved": "2026-11-29",
+      "url": "https://www.opendental.com/site/apiappointments.html"
+    },
+    {
+      "id": "opendental.capability.webhooks",
+      "label": "Open Dental documentation",
+      "retrieved": "2026-11-29",
+      "url": "https://www.opendental.com/site/apisubscriptions.html"
+    }
+  ],
+  "status": "live",
+  "subhead": "Prestique builds custom AI voice and text agents that work with Open Dental. You keep Open Dental; the agent works with it rather than replacing it.",
+  "title": "AI Receptionist for Open Dental | Prestique",
+  "vertical": "dental"
+}
