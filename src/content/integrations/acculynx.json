@@ -1,0 +1,119 @@
+{
+  "capabilities": [
+    {
+      "factIds": [
+        "acculynx.capability.book"
+      ],
+      "text": "AccuLynx's API can add or modify the initial appointment for a job"
+    },
+    {
+      "factIds": [
+        "acculynx.capability.status.2"
+      ],
+      "text": "AccuLynx's API has an endpoint that gets the appointment details for a calendar event"
+    },
+    {
+      "factIds": [
+        "acculynx.capability.lead.2"
+      ],
+      "text": "AccuLynx's API can create a new contact"
+    },
+    {
+      "factIds": [
+        "acculynx.access.model.2"
+      ],
+      "text": "Requirement: AccuLynx API access requires an active AccuLynx account and an API Key provided by the company administrator"
+    }
+  ],
+  "faqs": [
+    {
+      "a": "The agent can create a new contact, open a new job at the Lead milestone, add or modify the initial appointment for a job, and look up current milestone, milestone history, custom workflow statuses, and appointment details. It only does what AccuLynx's API allows and what you have approved.",
+      "q": "What does the agent actually do in AccuLynx?"
+    },
+    {
+      "a": "Using the AccuLynx API requires an active AccuLynx account and an API Key, which the company administrator of your AccuLynx account can provide.",
+      "q": "Do we need anything special set up in AccuLynx for this to work?"
+    },
+    {
+      "a": "Anything the agent shouldn't handle goes to your team with a summary of the call. Every call is also recorded with a transcript and a summary of what the caller needed. The agent can follow up by text message after a call.",
+      "q": "What happens when a caller asks about something the agent can't handle?"
+    },
+    {
+      "a": "You control what the agent says and does, and changes are made when you ask for them. Booking follows your own rules, such as your hours, your capacity, and what the agent won't do.",
+      "q": "How much control do we have over what the agent says and does?"
+    },
+    {
+      "a": "The free audit takes about five minutes and shows where an AI agent would help your business first. You can also book a call with Prestique to talk through your setup.",
+      "q": "How do we find out if this is a good fit for our business?"
+    },
+    {
+      "a": "Prestique is not affiliated with AccuLynx. AccuLynx is a trademark of its owner. Prestique builds custom AI voice and text agents for small businesses.",
+      "q": "Is Prestique affiliated with AccuLynx?"
+    }
+  ],
+  "headline": "A custom AI receptionist that works with AccuLynx.",
+  "howItWorks": [
+    {
+      "body": "When a caller contacts you about a new job, the agent can create a new contact and open a new job in AccuLynx at the Lead milestone. The agent only does what AccuLynx's API allows and what you have approved it to do.",
+      "title": "Answers calls and captures new leads"
+    },
+    {
+      "body": "The agent can add or modify the initial appointment for a job in AccuLynx. Booking follows your own rules — your hours, your capacity, and what the agent won't do.",
+      "title": "Books the initial appointment"
+    },
+    {
+      "body": "Prestique connects the agent to AccuLynx so it works from the same information your team sees. The API gives the agent access to current job milestone, milestone history, custom workflow statuses, and appointment details for a calendar event.",
+      "title": "Looks up job and appointment information"
+    }
+  ],
+  "intro": [
+    "Prestique builds custom AI voice and text agents for small businesses that run AccuLynx. The agent answers calls when your team can't — after hours and when the line is busy — and works with AccuLynx rather than replacing it.",
+    "Where AccuLynx offers an API, Prestique connects the agent to it so it can create records there, within what that API allows. You keep the software you already use. The agent works alongside it."
+  ],
+  "lastVerified": "2026-12-06",
+  "metaDescription": "What a custom AI receptionist from Prestique can do with AccuLynx, based on AccuLynx's own published API documentation.",
+  "platform": "AccuLynx",
+  "slug": "acculynx",
+  "sources": [
+    {
+      "id": "acculynx.access.model.2",
+      "label": "AccuLynx documentation",
+      "retrieved": "2026-12-06",
+      "url": "https://apidocs.acculynx.com/docs/overview.md"
+    },
+    {
+      "id": "acculynx.capability.book",
+      "label": "AccuLynx documentation",
+      "retrieved": "2026-12-06",
+      "url": "https://apidocs.acculynx.com/llms.txt"
+    },
+    {
+      "id": "acculynx.capability.lead",
+      "label": "AccuLynx documentation",
+      "retrieved": "2026-12-06",
+      "url": "https://apidocs.acculynx.com/llms.txt"
+    },
+    {
+      "id": "acculynx.capability.lead.2",
+      "label": "AccuLynx documentation",
+      "retrieved": "2026-12-06",
+      "url": "https://apidocs.acculynx.com/llms.txt"
+    },
+    {
+      "id": "acculynx.capability.status",
+      "label": "AccuLynx documentation",
+      "retrieved": "2026-12-06",
+      "url": "https://apidocs.acculynx.com/llms.txt"
+    },
+    {
+      "id": "acculynx.capability.status.2",
+      "label": "AccuLynx documentation",
+      "retrieved": "2026-12-06",
+      "url": "https://apidocs.acculynx.com/llms.txt"
+    }
+  ],
+  "status": "live",
+  "subhead": "A custom AI receptionist that works with AccuLynx. Built by Prestique for home service businesses.",
+  "title": "AI Receptionist for AccuLynx | Prestique",
+  "vertical": "hvac"
+}
