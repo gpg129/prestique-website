@@ -70,7 +70,7 @@
     "When your team can't get to the phone — after hours or when the line is busy — the agent answers. It can search availability by service, team member, and location in Square Appointments, and the returned availability can be turned into a booking by adding a customer. Booking follows your own rules, such as your hours, your capacity, and what the agent won't do.",
     "Anything the agent shouldn't handle goes to your team with a summary of the call. Every call is recorded with a transcript and a summary of what the caller needed. The agent can also follow up by text message after a call."
   ],
-  "lastVerified": "2026-11-29",
+  "lastVerified": "2026-12-06",
   "metaDescription": "What a custom AI receptionist from Prestique can do with Square Appointments, based on Square Appointments' own published API documentation.",
   "platform": "Square Appointments",
   "slug": "square-appointments",
@@ -78,25 +78,25 @@
     {
       "id": "square.capability.availability",
       "label": "Square Appointments documentation",
-      "retrieved": "2026-11-29",
+      "retrieved": "2026-12-06",
       "url": "https://developer.squareup.com/docs/bookings-api/what-it-is"
     },
     {
       "id": "square.capability.book.2",
       "label": "Square Appointments documentation",
-      "retrieved": "2026-11-29",
+      "retrieved": "2026-12-06",
       "url": "https://developer.squareup.com/docs/bookings-api/use-the-api"
     },
     {
       "id": "square.capability.status",
       "label": "Square Appointments documentation",
-      "retrieved": "2026-11-29",
+      "retrieved": "2026-12-06",
       "url": "https://developer.squareup.com/docs/bookings-api/use-the-api"
     },
     {
       "id": "square.capability.webhooks",
       "label": "Square Appointments documentation",
-      "retrieved": "2026-11-29",
+      "retrieved": "2026-12-06",
       "url": "https://developer.squareup.com/docs/bookings-api/use-the-api"
     }
   ],
