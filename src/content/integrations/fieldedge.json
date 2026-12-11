@@ -1,0 +1,95 @@
+{
+  "capabilities": [
+    {
+      "factIds": [
+        "fieldedge.capability.book.2"
+      ],
+      "text": "FieldEdge's API can assign a technician to a work order"
+    },
+    {
+      "factIds": [
+        "fieldedge.capability.status.2"
+      ],
+      "text": "FieldEdge's API can retrieve a work order by ID, including its status"
+    }
+  ],
+  "faqs": [
+    {
+      "a": "No. You keep the software you already use. Prestique builds an agent that works with FieldEdge rather than replacing it.",
+      "q": "Will I have to replace FieldEdge or change how my team uses it?"
+    },
+    {
+      "a": "Prestique connects the agent to FieldEdge's API. Through that API, the agent can create a new work order for a customer location and assign a technician to a work order, within what the API allows.",
+      "q": "How does the agent get information into FieldEdge?"
+    },
+    {
+      "a": "Anything the agent shouldn't handle goes to your team with a summary of the call. You control what the agent says and does, and changes are made when you ask for them.",
+      "q": "What if a caller asks something the agent shouldn't handle?"
+    },
+    {
+      "a": "Yes. Booking follows your own rules, such as your hours, your capacity, and what the agent won't do.",
+      "q": "Can I set rules about what the agent will and won't book?"
+    },
+    {
+      "a": "The free audit takes about five minutes and shows where an AI agent would help your business first. You can also book a call with Prestique to talk through your setup.",
+      "q": "How do I find out if this would actually help my business?"
+    },
+    {
+      "a": "Prestique is not affiliated with FieldEdge. FieldEdge is a trademark of its owner. Prestique builds custom AI voice and text agents for small businesses.",
+      "q": "Is Prestique affiliated with FieldEdge?"
+    }
+  ],
+  "headline": "A custom AI receptionist that works with FieldEdge.",
+  "howItWorks": [
+    {
+      "body": "The agent answers incoming calls and collects what it needs. Booking follows your own rules, such as your hours, your capacity, and what the agent won't do. Anything it shouldn't handle goes to your team with a summary of the call. Every call is recorded with a transcript and a summary of what the caller needed.",
+      "title": "Takes the call and gathers the details"
+    },
+    {
+      "body": "Using FieldEdge's API, the agent can create a new work order for a customer location and assign a technician to that work order. The agent only does what FieldEdge's API allows and what you have approved it to do.",
+      "title": "Creates work orders and assigns technicians in FieldEdge"
+    },
+    {
+      "body": "FieldEdge's API can retrieve a work order by ID, including its status. FieldEdge also tracks assignment status with states including pending, traveling, and working. The agent can query that information through the API and relay it to a caller. After a call, the agent can follow up by text message.",
+      "title": "Looks up job status when callers ask"
+    }
+  ],
+  "intro": [
+    "Prestique builds custom AI voice and text agents for small businesses. When you run FieldEdge, the agent connects to FieldEdge's API so it can create records there, within what that API allows.",
+    "The agent answers calls when your team can't — after hours and when the line is busy. You keep FieldEdge; the agent works with it rather than replacing it."
+  ],
+  "lastVerified": "2026-12-06",
+  "metaDescription": "What a custom AI receptionist from Prestique can do with FieldEdge, based on FieldEdge's own published API documentation.",
+  "platform": "FieldEdge",
+  "slug": "fieldedge",
+  "sources": [
+    {
+      "id": "fieldedge.capability.book",
+      "label": "FieldEdge documentation",
+      "retrieved": "2026-12-06",
+      "url": "https://docs-dev.fieldedge.com/llms.txt"
+    },
+    {
+      "id": "fieldedge.capability.book.2",
+      "label": "FieldEdge documentation",
+      "retrieved": "2026-12-06",
+      "url": "https://docs-dev.fieldedge.com/llms.txt"
+    },
+    {
+      "id": "fieldedge.capability.status",
+      "label": "FieldEdge documentation",
+      "retrieved": "2026-12-06",
+      "url": "https://docs-dev.fieldedge.com/llms.txt"
+    },
+    {
+      "id": "fieldedge.capability.status.2",
+      "label": "FieldEdge documentation",
+      "retrieved": "2026-12-06",
+      "url": "https://docs-dev.fieldedge.com/llms.txt"
+    }
+  ],
+  "status": "live",
+  "subhead": "Prestique builds a custom AI receptionist that works with FieldEdge. It answers calls, creates work orders, and checks job status using FieldEdge's API.",
+  "title": "AI Receptionist for FieldEdge | Prestique",
+  "vertical": "hvac"
+}
