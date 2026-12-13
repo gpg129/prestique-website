@@ -58,7 +58,7 @@
     "Prestique builds custom AI voice and text agents for small businesses. When you run FieldEdge, the agent connects to FieldEdge's API so it can create records there, within what that API allows.",
     "The agent answers calls when your team can't — after hours and when the line is busy. You keep FieldEdge; the agent works with it rather than replacing it."
   ],
-  "lastVerified": "2026-12-06",
+  "lastVerified": "2026-12-13",
   "metaDescription": "What a custom AI receptionist from Prestique can do with FieldEdge, based on FieldEdge's own published API documentation.",
   "platform": "FieldEdge",
   "slug": "fieldedge",
@@ -66,25 +66,25 @@
     {
       "id": "fieldedge.capability.book",
       "label": "FieldEdge documentation",
-      "retrieved": "2026-12-06",
+      "retrieved": "2026-12-13",
       "url": "https://docs-dev.fieldedge.com/llms.txt"
     },
     {
       "id": "fieldedge.capability.book.2",
       "label": "FieldEdge documentation",
-      "retrieved": "2026-12-06",
+      "retrieved": "2026-12-13",
       "url": "https://docs-dev.fieldedge.com/llms.txt"
     },
     {
       "id": "fieldedge.capability.status",
       "label": "FieldEdge documentation",
-      "retrieved": "2026-12-06",
+      "retrieved": "2026-12-13",
       "url": "https://docs-dev.fieldedge.com/llms.txt"
     },
     {
       "id": "fieldedge.capability.status.2",
       "label": "FieldEdge documentation",
-      "retrieved": "2026-12-06",
+      "retrieved": "2026-12-13",
       "url": "https://docs-dev.fieldedge.com/llms.txt"
     }
   ],
