@@ -1,0 +1,89 @@
+{
+  "capabilities": [
+    {
+      "factIds": [
+        "vetspire.capability.book.2"
+      ],
+      "text": "Vetspire's GraphQL API has a createAppointment mutation that creates an appointment"
+    },
+    {
+      "factIds": [
+        "vetspire.access.model"
+      ],
+      "text": "Requirement: API keys generated in the admin dashboard have read and write access to the entire organization's data"
+    }
+  ],
+  "faqs": [
+    {
+      "a": "No. You keep Vetspire. The agent works with it rather than replacing it.",
+      "q": "Do we have to switch away from Vetspire?"
+    },
+    {
+      "a": "Vetspire's API has a createAppointment mutation that creates an appointment and an updateAppointment mutation for changing an existing appointment. The agent uses those mutations. It only does what Vetspire's API allows and what you have approved it to do.",
+      "q": "What can the agent actually do inside Vetspire?"
+    },
+    {
+      "a": "You control what the agent says and does, and changes are made when you ask for them. Booking follows your own rules, such as your hours, your capacity and what the agent won't do.",
+      "q": "Who controls what the agent says and does?"
+    },
+    {
+      "a": "Anything the agent shouldn't handle goes to your team with a summary of the call. Every call is also recorded with a transcript and a summary of what the caller needed.",
+      "q": "What happens when a caller asks something the agent can't handle?"
+    },
+    {
+      "a": "The free audit takes about five minutes and shows where an AI agent would help your business first. You can also book a call with Prestique to talk through your setup.",
+      "q": "How do we find out whether this would help our clinic?"
+    },
+    {
+      "a": "Prestique is not affiliated with Vetspire. Vetspire is a trademark of its owner. Prestique builds custom AI voice and text agents for small businesses.",
+      "q": "Is Prestique affiliated with Vetspire?"
+    }
+  ],
+  "headline": "A custom AI receptionist that works with Vetspire.",
+  "howItWorks": [
+    {
+      "body": "Vetspire offers a GraphQL API. Prestique connects the agent to it so the agent works from the same information your team sees. The agent only does what Vetspire's API allows and what you have approved it to do.",
+      "title": "Connected to Vetspire's API"
+    },
+    {
+      "body": "Vetspire's API includes a createAppointment mutation that creates an appointment and an updateAppointment mutation for changing an existing appointment. Prestique connects the agent to both, within what that API allows.",
+      "title": "Books and updates appointments"
+    },
+    {
+      "body": "Every call is recorded with a transcript and a summary of what the caller needed. Anything the agent shouldn't handle goes to your team with a summary of the call. The agent can also follow up by text message after a call.",
+      "title": "Every call is recorded and handed off cleanly"
+    }
+  ],
+  "intro": [
+    "Prestique builds custom AI voice and text agents for small businesses. The agent answers calls when your team can't: after hours and when the line is busy.",
+    "You keep Vetspire. The agent works with it rather than replacing it, and booking follows your own rules, such as your hours, your capacity and what the agent won't do."
+  ],
+  "lastVerified": "2026-12-20",
+  "metaDescription": "What a custom AI receptionist from Prestique can do with Vetspire, based on Vetspire's own published API documentation.",
+  "platform": "Vetspire",
+  "slug": "vetspire",
+  "sources": [
+    {
+      "id": "vetspire.access.model",
+      "label": "Vetspire documentation",
+      "retrieved": "2026-12-20",
+      "url": "https://developer.vetspire.com/"
+    },
+    {
+      "id": "vetspire.capability.book.2",
+      "label": "Vetspire documentation",
+      "retrieved": "2026-12-20",
+      "url": "https://developer.vetspire.com/mutations/ScheduleMutations"
+    },
+    {
+      "id": "vetspire.capability.book.3",
+      "label": "Vetspire documentation",
+      "retrieved": "2026-12-20",
+      "url": "https://developer.vetspire.com/mutations/ScheduleMutations"
+    }
+  ],
+  "status": "live",
+  "subhead": "Prestique builds a custom AI receptionist that works with Vetspire. It answers calls and books appointments using Vetspire's API.",
+  "title": "AI Receptionist for Vetspire | Prestique",
+  "vertical": "veterinary"
+}
