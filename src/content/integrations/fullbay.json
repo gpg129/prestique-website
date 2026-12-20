@@ -70,7 +70,7 @@
       "url": "https://api.fullbay.com/repair/openapi?format=json"
     }
   ],
-  "status": "live",
+  "status": "withdrawn",
   "subhead": "An AI receptionist built to work with Fullbay. Prestique builds it; you control what it does.",
   "title": "AI Receptionist for Fullbay | Prestique",
   "vertical": "auto_repair"
