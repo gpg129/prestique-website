@@ -1,0 +1,131 @@
+{
+  "capabilities": [
+    {
+      "factIds": [
+        "shopmonkey.capability.book.2"
+      ],
+      "text": "Shopmonkey's API can update an existing appointment"
+    },
+    {
+      "factIds": [
+        "shopmonkey.capability.status.3"
+      ],
+      "text": "Shopmonkey's API has an endpoint that finds an order by its ID"
+    },
+    {
+      "factIds": [
+        "shopmonkey.capability.lead"
+      ],
+      "text": "Shopmonkey provides POST /v3/customer endpoint to create customer records"
+    },
+    {
+      "factIds": [
+        "shopmonkey.capability.webhooks.2"
+      ],
+      "text": "Shopmonkey provides POST /v3/webhook endpoint to register webhooks"
+    },
+    {
+      "factIds": [
+        "shopmonkey.access.model"
+      ],
+      "text": "Requirement: Only Admins can create API Keys in Shopmonkey"
+    }
+  ],
+  "faqs": [
+    {
+      "a": "No. You keep Shopmonkey. The agent works with it rather than replacing it. Prestique builds a separate, custom agent that connects to Shopmonkey's API.",
+      "q": "Does this replace Shopmonkey?"
+    },
+    {
+      "a": "Through Shopmonkey's API, the agent can create an appointment, update an existing appointment, and create a customer record. It can also look up an order by its ID. The agent only does what Shopmonkey's API allows and what you have approved it to do.",
+      "q": "What can the agent actually do inside Shopmonkey?"
+    },
+    {
+      "a": "Shopmonkey requires an API Key to connect. Only Admins can create API Keys in Shopmonkey.",
+      "q": "What access does Shopmonkey require to make this work?"
+    },
+    {
+      "a": "Anything the agent shouldn't handle goes to your team with a summary of the call. You control what the agent says and does, so you decide where that line is.",
+      "q": "What happens when a caller asks about something the agent can't handle?"
+    },
+    {
+      "a": "The free audit takes about five minutes and shows where an AI agent would help your business first. You can also book a call with Prestique to talk through your setup.",
+      "q": "How do I find out if this is a good fit for my shop?"
+    },
+    {
+      "a": "Prestique is not affiliated with Shopmonkey. Shopmonkey is a trademark of its owner. Prestique builds custom AI voice and text agents for small businesses.",
+      "q": "Is Prestique affiliated with Shopmonkey?"
+    }
+  ],
+  "headline": "A custom AI receptionist that works with Shopmonkey.",
+  "howItWorks": [
+    {
+      "body": "The agent answers calls when your team can't, including after hours and when the line is busy. Booking follows your own rules, such as your hours, your capacity, and what the agent won't do. Shopmonkey's API includes an endpoint to create an appointment and an endpoint to update an existing appointment, and Prestique connects the agent to both.",
+      "title": "Answers calls and books appointments"
+    },
+    {
+      "body": "Shopmonkey's API includes an endpoint to create a customer record. Prestique connects the agent to it so it can create records there, within what that API allows. The agent only does what Shopmonkey's API allows and what you have approved it to do.",
+      "title": "Creates customer records in Shopmonkey"
+    },
+    {
+      "body": "Every call is recorded with a transcript and a summary of what the caller needed. The agent can follow up by text message after a call. Anything the agent shouldn't handle goes to your team with a summary of the call.",
+      "title": "Logs every call and follows up by text"
+    }
+  ],
+  "intro": [
+    "Prestique builds custom AI voice and text agents for auto repair and diesel shops that run Shopmonkey. The agent answers calls when your team can't, and connects to Shopmonkey's API so it can create records there, within what that API allows.",
+    "You keep Shopmonkey. The agent works with it rather than replacing it. You control what the agent says and does, and changes are made when you ask for them."
+  ],
+  "lastVerified": "2026-12-20",
+  "metaDescription": "What a custom AI receptionist from Prestique can do with Shopmonkey, based on Shopmonkey's own published API documentation.",
+  "platform": "Shopmonkey",
+  "slug": "shopmonkey",
+  "sources": [
+    {
+      "id": "shopmonkey.access.model",
+      "label": "Shopmonkey documentation",
+      "retrieved": "2026-12-20",
+      "url": "https://shopmonkey.dev/overview"
+    },
+    {
+      "id": "shopmonkey.capability.book",
+      "label": "Shopmonkey documentation",
+      "retrieved": "2026-12-20",
+      "url": "https://shopmonkey.dev/resources/appointment"
+    },
+    {
+      "id": "shopmonkey.capability.book.2",
+      "label": "Shopmonkey documentation",
+      "retrieved": "2026-12-20",
+      "url": "https://shopmonkey.dev/resources/appointment"
+    },
+    {
+      "id": "shopmonkey.capability.lead",
+      "label": "Shopmonkey documentation",
+      "retrieved": "2026-12-20",
+      "url": "https://shopmonkey.dev/resources/customer"
+    },
+    {
+      "id": "shopmonkey.capability.status.3",
+      "label": "Shopmonkey documentation",
+      "retrieved": "2026-12-20",
+      "url": "https://shopmonkey.dev/resources/order"
+    },
+    {
+      "id": "shopmonkey.capability.webhooks",
+      "label": "Shopmonkey documentation",
+      "retrieved": "2026-12-20",
+      "url": "https://shopmonkey.dev/webhooks"
+    },
+    {
+      "id": "shopmonkey.capability.webhooks.2",
+      "label": "Shopmonkey documentation",
+      "retrieved": "2026-12-20",
+      "url": "https://shopmonkey.dev/resources/webhook"
+    }
+  ],
+  "status": "live",
+  "subhead": "Prestique builds a custom AI receptionist that works with Shopmonkey. It answers calls, books appointments, and creates customer records through Shopmonkey's API.",
+  "title": "AI Receptionist for Shopmonkey | Prestique",
+  "vertical": "auto_repair"
+}
