@@ -58,7 +58,7 @@
     "Prestique builds custom AI voice and text agents for small businesses. The agent answers calls when your team can't: after hours and when the line is busy.",
     "You keep Vetspire. The agent works with it rather than replacing it, and booking follows your own rules, such as your hours, your capacity and what the agent won't do."
   ],
-  "lastVerified": "2026-12-20",
+  "lastVerified": "2026-12-27",
   "metaDescription": "What a custom AI receptionist from Prestique can do with Vetspire, based on Vetspire's own published API documentation.",
   "platform": "Vetspire",
   "slug": "vetspire",
@@ -66,19 +66,19 @@
     {
       "id": "vetspire.access.model",
       "label": "Vetspire documentation",
-      "retrieved": "2026-12-20",
+      "retrieved": "2026-12-27",
       "url": "https://developer.vetspire.com/"
     },
     {
       "id": "vetspire.capability.book.2",
       "label": "Vetspire documentation",
-      "retrieved": "2026-12-20",
+      "retrieved": "2026-12-27",
       "url": "https://developer.vetspire.com/mutations/ScheduleMutations"
     },
     {
       "id": "vetspire.capability.book.3",
       "label": "Vetspire documentation",
-      "retrieved": "2026-12-20",
+      "retrieved": "2026-12-27",
       "url": "https://developer.vetspire.com/mutations/ScheduleMutations"
     }
   ],

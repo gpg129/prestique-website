@@ -64,7 +64,7 @@
     "Prestique builds custom AI voice and text agents for small businesses. The agent answers calls when your team can't — after hours and when the line is busy. Every call is recorded with a transcript and a summary of what the caller needed. Anything the agent shouldn't handle goes to your team with a summary of the call.",
     "You keep the software you already use. The agent works with Lawmatics rather than replacing it. Where Lawmatics offers an API, Prestique connects the agent to it so it can create records there, within what that API allows. The agent only does what Lawmatics's API allows and what you have approved it to do."
   ],
-  "lastVerified": "2026-12-20",
+  "lastVerified": "2026-12-27",
   "metaDescription": "What a custom AI receptionist from Prestique can do with Lawmatics, based on Lawmatics' own published API documentation.",
   "platform": "Lawmatics",
   "slug": "lawmatics",
@@ -72,19 +72,19 @@
     {
       "id": "lawmatics.capability.book",
       "label": "Lawmatics documentation",
-      "retrieved": "2026-12-20",
+      "retrieved": "2026-12-27",
       "url": "https://docs.lawmatics.com/"
     },
     {
       "id": "lawmatics.capability.lead",
       "label": "Lawmatics documentation",
-      "retrieved": "2026-12-20",
+      "retrieved": "2026-12-27",
       "url": "https://docs.lawmatics.com/"
     },
     {
       "id": "lawmatics.capability.webhooks",
       "label": "Lawmatics documentation",
-      "retrieved": "2026-12-20",
+      "retrieved": "2026-12-27",
       "url": "https://help.lawmatics.com/en/articles/15438485-outbound-webhooks"
     }
   ],
