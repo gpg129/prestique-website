@@ -1,6 +1,6 @@
 ---
-title: "Automated Scheduling Cuts No-Shows for Roofers"
-description: "Learn how automated appointment scheduling reducing no-shows for roofing contractors saves thousands in lost revenue during storm season and beyond."
+title: "Reducing Appointment No-Shows at a Roofing Company: Examples"
+description: "Practical examples and reminders that help roofing contractors cut no-shows during storm season. Includes a checklist — plus our free 5-minute AI audit."
 pubDate: 2026-09-24
 keyword: "automated appointment scheduling reducing no-shows for roofing contractors"
 vertical: "hvac"
