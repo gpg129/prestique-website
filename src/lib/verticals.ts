@@ -27,8 +27,8 @@ export const VERTICALS: Record<string, VerticalConfig> = {
     headline: 'Home service businesses miss up to 62% of their calls.',
     subhead: 'HVAC, plumbing, electrical, roofing — every missed call is a job that walks to whoever picks up first. Prestique builds the AI that catches them.',
     statBadge: '62% of calls missed',
-    metaTitle: 'AI for Home Service Businesses | Prestique',
-    metaDescription: 'See exactly what Prestique builds for HVAC, plumbing, electrical, and roofing companies — voice agents, missed-call SMS, CRM automation. Free 5-minute audit.',
+    metaTitle: 'AI Voice Agents for Home Service Businesses | Prestique',
+    metaDescription: 'We build voice agents, missed-call SMS, and CRM automation for HVAC, plumbing, electrical, and roofing companies. Book a free 5-minute AI audit.',
   },
   dental: {
     slug: 'dental',
