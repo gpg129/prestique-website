@@ -1,0 +1,95 @@
+{
+  "capabilities": [
+    {
+      "factIds": [
+        "smokeball.capability.book"
+      ],
+      "text": "Smokeball's API has a POST /events endpoint that creates a new event"
+    },
+    {
+      "factIds": [
+        "smokeball.capability.lead"
+      ],
+      "text": "Smokeball's create-matter endpoint can create a Lead using the isLead=true parameter"
+    },
+    {
+      "factIds": [
+        "smokeball.capability.webhooks"
+      ],
+      "text": "Smokeball's API supports webhook subscriptions that send event notifications as an HTTP POST to a callback URL"
+    }
+  ],
+  "faqs": [
+    {
+      "a": "No. You keep the software you already use. The agent works with Smokeball rather than replacing it.",
+      "q": "Will this replace Smokeball?"
+    },
+    {
+      "a": "Where Smokeball's API allows, the agent can create a Lead and create a new event. The agent only does what Smokeball's API allows and what you have approved it to do.",
+      "q": "What can the agent actually do inside Smokeball?"
+    },
+    {
+      "a": "You control what the agent says and does, and changes are made when you ask for them.",
+      "q": "Who controls what the agent says and does?"
+    },
+    {
+      "a": "Anything the agent shouldn't handle goes to your team with a summary of the call.",
+      "q": "What happens if a caller asks something the agent shouldn't handle?"
+    },
+    {
+      "a": "The free audit takes about five minutes and shows where an AI agent would help your business first. You can also book a call with Prestique to talk through your setup.",
+      "q": "How do we get started?"
+    },
+    {
+      "a": "Prestique is not affiliated with Smokeball. Smokeball is a trademark of its owner. Prestique builds custom AI voice and text agents for small businesses.",
+      "q": "Is Prestique affiliated with Smokeball?"
+    }
+  ],
+  "headline": "A custom AI receptionist that works with Smokeball.",
+  "howItWorks": [
+    {
+      "body": "The agent answers calls when your team can't. Where Smokeball's API allows, it can create a Lead in Smokeball using the create-matter endpoint. The agent only does what Smokeball's API allows and what you have approved it to do.",
+      "title": "Answers calls and captures the lead"
+    },
+    {
+      "body": "Where Smokeball's API allows, the agent can create a new event using the events endpoint. Booking follows your own rules, such as your hours, your capacity, and what the agent won't do.",
+      "title": "Schedules into Smokeball"
+    },
+    {
+      "body": "Anything the agent shouldn't handle goes to your team with a summary of the call. Every call is recorded with a transcript and a summary of what the caller needed. The agent can also follow up by text message after a call.",
+      "title": "Hands off and follows up"
+    }
+  ],
+  "intro": [
+    "Prestique builds custom AI voice and text agents for small businesses. When your team can't get to the phone — after hours or when the line is busy — the agent answers.",
+    "Where Smokeball offers an API, Prestique connects the agent to it so it can create records there, within what that API allows. You keep Smokeball; the agent works with it rather than replacing it."
+  ],
+  "lastVerified": "2026-12-27",
+  "metaDescription": "What a custom AI receptionist from Prestique can do with Smokeball, based on Smokeball's own published API documentation.",
+  "platform": "Smokeball",
+  "slug": "smokeball",
+  "sources": [
+    {
+      "id": "smokeball.capability.book",
+      "label": "Smokeball documentation",
+      "retrieved": "2026-12-27",
+      "url": "https://docs.smokeball.com/api-reference/events/create-event.md"
+    },
+    {
+      "id": "smokeball.capability.lead",
+      "label": "Smokeball documentation",
+      "retrieved": "2026-12-27",
+      "url": "https://docs.smokeball.com/llms.txt"
+    },
+    {
+      "id": "smokeball.capability.webhooks",
+      "label": "Smokeball documentation",
+      "retrieved": "2026-12-27",
+      "url": "https://docs.smokeball.com/docs/api-docs/wivbkstcwngb5-webhooks.md"
+    }
+  ],
+  "status": "live",
+  "subhead": "A custom AI receptionist that answers calls and works with Smokeball. Built by Prestique for law firms.",
+  "title": "AI Receptionist for Smokeball | Prestique",
+  "vertical": "law"
+}
